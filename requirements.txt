@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+pyserial
+pynmea2
+reportlab
+pillow
+opencv-python-headless
