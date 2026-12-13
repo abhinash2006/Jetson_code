@@ -1,0 +1,7 @@
+integrated_env/
+static_images/
+saved_reports/
+sync_captures/
+__pycache__/
+*.log
+*.save
